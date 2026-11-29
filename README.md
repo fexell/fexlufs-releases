@@ -1,2 +1,2 @@
 # fexlufs-releases
-A LUFS, PEAK, DR (DYNAMIC RANGE) METER
+FEXLUFS is a VST3 loudness and dynamics metering plugin designed for mixing and mastering. It tracks Integrated, Short-term, and Momentary LUFS against customizable platform targets, monitors True Peak (dBTP) ceilings, and measures dynamics via PLR, PSR, and LRA. Includes a time-based history graph, A/B section snapshots with reference comparison, and stereo correlation and L/R balance meters.
